@@ -17,6 +17,9 @@ export const metadata: Metadata = {
       "Racold Service Center | Racold Geyser, Heater & Heat Pump Service",
     template: "%s | Racold Service Center",
   },
+  verification: {
+    google: "_wd66_w6uhhijW-tdnYDinZUt50ImZl1yLy-Zckf-qw",
+  },
 
   description:
     "Authorized Racold Service Center providing Racold geyser, water heater and heat pump repair, installation & maintenance in Bangalore, Tumkur, Mysore and across Karnataka. Call Racold customer care for fast doorstep service.",
